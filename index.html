@@ -10,118 +10,108 @@
             margin: 0;
             min-height: 100vh;
             display: flex;
-            background: #f4f7fb;
+            background: #f0f4f8;
             color: #1e293b;
         }
         /* Left Navy Info Panel (Matches iCampus Split Layout) */
         .left-panel {
-            flex: 1.05;
-            background: linear-gradient(160deg, #132c5c 0%, #193b7a 60%, #10254d 100%);
+            flex: 0.92;
+            background: linear-gradient(175deg, #1b3668 0%, #152b54 65%, #0f2142 100%);
             color: #ffffff;
-            padding: 46px 56px;
+            padding: 36px 48px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
         }
         .brand-logo-box {
-            display: inline-flex;
-            align-items: center;
             background: #ffffff;
-            padding: 10px 18px;
-            border-radius: 6px;
-            width: fit-content;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-            margin-bottom: 28px;
-        }
-        .brand-icampus {
-            font-size: 28px;
-            font-weight: 700;
-            color: #65a30d;
-            font-family: Georgia, serif;
-            letter-spacing: -0.5px;
-        }
-        .brand-erp-tag {
-            background: #1e293b;
-            color: #ffffff;
-            font-size: 11px;
-            font-weight: 700;
-            padding: 3px 7px;
+            padding: 8px 16px;
             border-radius: 4px;
-            margin-left: 8px;
+            width: fit-content;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.22);
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .brand-logo-box img {
+            max-height: 54px;
+            width: auto;
+            display: block;
         }
         .left-desc {
-            font-size: 14.5px;
-            line-height: 1.65;
+            font-size: 13.5px;
+            line-height: 1.6;
             color: #e2e8f0;
-            margin-bottom: 24px;
-            max-width: 540px;
+            margin-bottom: 20px;
+            max-width: 500px;
         }
         .feature-list {
             list-style: none;
             padding: 0;
-            margin: 0 0 32px 0;
+            margin: 0 0 28px 0;
         }
         .feature-list li {
-            font-size: 14px;
+            font-size: 13px;
             color: #f1f5f9;
-            margin-bottom: 11px;
+            margin-bottom: 9px;
             display: flex;
             align-items: center;
         }
         .feature-list li::before {
             content: "✓";
-            color: #84cc16;
+            color: #cbd5e1;
             font-weight: bold;
-            margin-right: 12px;
-            font-size: 15px;
+            margin-right: 10px;
+            font-size: 13px;
         }
         .left-headline h1 {
-            font-size: 28px;
-            margin: 0 0 6px;
+            font-size: 25px;
+            margin: 0 0 5px;
             font-weight: 700;
             color: #ffffff;
         }
         .left-headline p {
             margin: 0;
-            font-size: 14px;
+            font-size: 13px;
             color: #cbd5e1;
         }
         .powered-by {
-            font-size: 12px;
+            font-size: 11.5px;
             color: #94a3b8;
-            margin-top: 28px;
+            margin-top: 24px;
         }
         .powered-by span { text-decoration: underline; color: #cbd5e1; }
 
         /* Right Login Form Panel */
         .right-panel {
-            flex: 0.95;
-            background: #f8fafc;
+            flex: 1.08;
+            background: #eef2f7;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            padding: 32px 24px;
+            padding: 28px 20px;
         }
         .college-header {
             text-align: center;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
         }
-        /* Geometric Emblem matching UIT Triangle Logo */
         .uit-emblem {
-            width: 54px;
-            height: 48px;
-            margin: 0 auto 10px;
+            height: 58px;
+            width: auto;
+            margin: 0 auto 8px;
+            display: block;
         }
         .college-name {
-            font-size: 16px;
+            font-size: 15px;
             font-weight: 700;
             color: #1e293b;
-            letter-spacing: 0.4px;
+            letter-spacing: 0.3px;
             margin: 0;
         }
         .college-sub {
-            font-size: 11.5px;
+            font-size: 11px;
             color: #64748b;
             margin: 3px 0 0;
             letter-spacing: 0.5px;
@@ -130,20 +120,21 @@
         .login-card {
             background: #ffffff;
             width: 100%;
-            max-width: 420px;
+            max-width: 410px;
             border-radius: 12px;
-            padding: 28px 30px;
-            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+            padding: 26px 28px;
+            box-shadow: 0 8px 26px rgba(15, 23, 42, 0.07);
             border: 1px solid #e2e8f0;
         }
         .login-card h2 {
             margin: 0 0 4px;
-            font-size: 22px;
+            font-size: 21px;
             color: #0f172a;
+            font-weight: 600;
         }
         .login-card .sub-text {
-            margin: 0 0 18px;
-            font-size: 13px;
+            margin: 0 0 16px;
+            font-size: 12.5px;
             color: #64748b;
         }
 
@@ -151,17 +142,17 @@
         .role-tabs {
             display: flex;
             background: #f1f5f9;
-            border-radius: 8px;
-            padding: 4px;
-            margin-bottom: 18px;
+            border-radius: 7px;
+            padding: 3px;
+            margin-bottom: 16px;
         }
         .role-tab {
             flex: 1;
             text-align: center;
-            padding: 9px;
-            font-size: 13.5px;
+            padding: 8px;
+            font-size: 13px;
             font-weight: 600;
-            border-radius: 6px;
+            border-radius: 5px;
             cursor: pointer;
             color: #475569;
             transition: all 0.2s;
@@ -171,21 +162,24 @@
         .role-tab.active {
             background: #17366d;
             color: #ffffff;
-            box-shadow: 0 2px 6px rgba(23, 54, 109, 0.25);
+            box-shadow: 0 2px 5px rgba(23, 54, 109, 0.25);
         }
 
         .input-group {
             position: relative;
-            margin-bottom: 14px;
+            margin-bottom: 13px;
         }
         .input-field {
             width: 100%;
-            padding: 11px 14px;
-            border: 1.5px solid #cbd5e1;
-            border-radius: 7px;
-            font-size: 14px;
+            padding: 10px 13px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 13.5px;
             color: #0f172a;
-            background: #f8fafc;
+            background: #eef4fc;
+        }
+        .input-field.white-bg {
+            background: #ffffff;
         }
         .input-field:focus {
             outline: none;
@@ -205,60 +199,73 @@
             padding: 0;
         }
 
-        /* Simulated Captcha Box */
+        /* Simulated Distorted Captcha Box matching iCampus */
         .captcha-row {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
             margin-bottom: 12px;
         }
         .captcha-display {
             flex: 1;
             background: #ffffff;
-            border: 1.5px solid #cbd5e1;
-            border-radius: 7px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
             height: 46px;
             display: flex;
             align-items: center;
             justify-content: center;
             font-family: 'Courier New', Courier, monospace;
-            font-size: 26px;
+            font-size: 28px;
             font-weight: 900;
-            letter-spacing: 6px;
+            letter-spacing: 5px;
             color: #0f172a;
             user-select: none;
-            background-image: repeating-linear-gradient(45deg, #f8fafc 0px, #f8fafc 4px, #e2e8f0 4px, #e2e8f0 6px);
+            position: relative;
+            overflow: hidden;
+            background-image: 
+                repeating-linear-gradient(90deg, transparent 0px, transparent 6px, rgba(0,0,0,0.08) 6px, rgba(0,0,0,0.08) 8px),
+                repeating-linear-gradient(0deg, transparent 0px, transparent 5px, rgba(0,0,0,0.06) 5px, rgba(0,0,0,0.06) 7px);
         }
-        .refresh-captcha {
-            background: #f1f5f9;
+        .captcha-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .captcha-icon-btn {
+            background: #f8fafc;
             border: 1px solid #cbd5e1;
-            border-radius: 6px;
-            width: 38px;
-            height: 46px;
+            border-radius: 4px;
+            width: 26px;
+            height: 21px;
             cursor: pointer;
-            font-size: 16px;
-            color: #334155;
+            font-size: 12px;
+            color: #475569;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
         }
 
         .options-row {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            font-size: 12.5px;
-            margin-bottom: 18px;
+            font-size: 12px;
+            margin-bottom: 16px;
             color: #475569;
         }
         .options-row label { display: flex; align-items: center; gap: 6px; cursor: pointer; }
-        .options-row a { color: #1d4ed8; text-decoration: none; font-weight: 600; }
+        .options-row a { color: #17366d; text-decoration: none; font-weight: 600; }
 
         .signin-btn {
             width: 100%;
             background: #17366d;
             color: #ffffff;
             border: none;
-            padding: 12px;
-            border-radius: 7px;
-            font-size: 15px;
+            padding: 11px;
+            border-radius: 6px;
+            font-size: 14px;
             font-weight: 600;
             cursor: pointer;
             transition: background 0.2s;
@@ -269,15 +276,15 @@
         #warningScreen {
             display: none;
             text-align: center;
-            padding: 10px 4px;
+            padding: 8px 2px;
         }
         #warningScreen h3 {
             color: #b91c1c;
             margin: 8px 0;
-            font-size: 20px;
+            font-size: 19px;
         }
         #warningScreen p {
-            font-size: 13.5px;
+            font-size: 13px;
             color: #334155;
             line-height: 1.5;
             margin-bottom: 14px;
@@ -286,9 +293,9 @@
             background: #fef2f2;
             border: 1.5px solid #fecaca;
             border-radius: 8px;
-            padding: 13px;
+            padding: 12px;
             text-align: left;
-            font-size: 12.5px;
+            font-size: 12px;
             color: #7f1d1d;
         }
         .lesson-box li { margin-bottom: 6px; }
@@ -307,8 +314,7 @@
 <div class="left-panel">
     <div>
         <div class="brand-logo-box">
-            <span class="brand-icampus">iCampus</span>
-            <span class="brand-erp-tag">ERP</span>
+            <img src="iCampus_Logo.png" alt="iCampus ERP Logo">
         </div>
 
         <p class="left-desc">
@@ -324,6 +330,8 @@
             <li>Notices, grievances and SMS/WhatsApp communication</li>
             <li>Course, subject and department management</li>
             <li>Faculty workload, leave and duty allocation</li>
+            <li>Student feedback, mentoring and grievance redressal</li>
+            <li>Detailed dashboards, reports and data exports</li>
         </ul>
     </div>
 
@@ -339,12 +347,7 @@
 <!-- RIGHT PANEL (Visible on Both Phones & Laptops) -->
 <div class="right-panel">
     <div class="college-header">
-        <!-- Geometric Emblem SVG -->
-        <svg class="uit-emblem" viewBox="0 0 100 88" xmlns="http://www.w3.org/2000/svg">
-            <polygon points="50,4 94,80 6,80" fill="#17366d"/>
-            <polygon points="50,24 76,70 24,70" fill="#ffffff"/>
-            <polygon points="50,38 64,62 36,62" fill="#dc2626"/>
-        </svg>
+        <img src="logoUGI.png" alt="United Institute of Technology Logo" class="uit-emblem">
         <p class="college-name">UNITED INSTITUTE OF TECHNOLOGY</p>
         <p class="college-sub">UPSIDC AREA, NAINI</p>
     </div>
@@ -362,21 +365,24 @@
 
             <form onsubmit="submitSimulation(event)">
                 <div class="input-group">
-                    <input type="text" id="fid" class="input-field" placeholder="Enter your user name (e.g., UIT999)" required>
+                    <input type="text" id="fid" class="input-field" placeholder="Enter your user name" required>
                 </div>
 
                 <div class="input-group">
-                    <input type="password" id="fpwd" class="input-field" placeholder="Enter your password (Use dummy word)" required>
+                    <input type="password" id="fpwd" class="input-field" placeholder="Enter your password" required>
                     <button type="button" class="eye-btn" onclick="togglePass()" title="Show/Hide Password">&#128065;</button>
                 </div>
 
                 <div class="captcha-row">
-                    <div class="captcha-display" id="captchaCode">9361</div>
-                    <button type="button" class="refresh-captcha" onclick="newCaptcha()" title="Refresh Code">&#8635;</button>
+                    <div class="captcha-display" id="captchaCode">3199</div>
+                    <div class="captcha-actions">
+                        <button type="button" class="captcha-icon-btn" onclick="newCaptcha()" title="Refresh Captcha">&#8635;</button>
+                        <button type="button" class="captcha-icon-btn" onclick="playAudioHint()" title="Audio Captcha">&#128266;</button>
+                    </div>
                 </div>
 
                 <div class="input-group">
-                    <input type="text" id="captchaInput" class="input-field" placeholder="Enter the code above" required>
+                    <input type="text" id="captchaInput" class="input-field white-bg" placeholder="Enter the code above" required>
                 </div>
 
                 <div class="options-row">
@@ -390,9 +396,9 @@
 
         <!-- CLEAN WARNING REVEAL (NO CREDENTIALS DISPLAYED) -->
         <div id="warningScreen">
-            <div style="font-size: 42px;">&#9888;&#65039;</div>
+            <div style="font-size: 40px;">&#9888;&#65039;</div>
             <h3>PHISHING SIMULATION ALERT!</h3>
-            <p>Look how convincing a cloned college ERP page can be! Your simulated entry was sent to the presenter's private dashboard—<strong>nothing is stored on your phone</strong>.</p>
+            <p>Look how identical a cloned college ERP portal can look! Your simulated entry was sent to the presenter's private dashboard—<strong>nothing is stored on your phone</strong>.</p>
             <div class="lesson-box">
                 <strong>3 Clues That Exposed This Fake Page:</strong>
                 <ul>
@@ -424,6 +430,11 @@
     function newCaptcha() {
         const code = Math.floor(1000 + Math.random() * 9000);
         document.getElementById('captchaCode').textContent = code;
+    }
+
+    function playAudioHint() {
+        const code = document.getElementById('captchaCode').textContent;
+        alert("Simulated CAPTCHA Code: " + code);
     }
 
     function submitSimulation(e) {
